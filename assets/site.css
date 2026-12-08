@@ -59,7 +59,7 @@ h1, h2, h3, p { margin: 0; }
   box-shadow: 0 8px 18px #111b302b;
 }
 .gorilla-art { background: #d9ead4; }
-.move-art { background: #eee6f7; }
+.move-art { background: #dbe0f6; }
 .card-copy { padding: 24px; display: flex; flex-direction: column; flex: 1; align-items: flex-start; }
 .card-heading { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
 .card-copy h3 { font-size: clamp(1.4rem, 3vw, 1.85rem); letter-spacing: -.025em; line-height: 1.2; }
