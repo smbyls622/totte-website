@@ -41,6 +41,8 @@ h1, h2, h3, p { margin: 0; }
 .section-head span { color: var(--muted); font-size: .78rem; }
 .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .app-card { background: var(--panel); border: 1px solid var(--line); border-radius: 15px; overflow: hidden; display: flex; flex-direction: column; }
+.linked-card { position: relative; }
+.linked-card .app-link::after { content: ""; position: absolute; inset: 0; }
 .card-art {
   aspect-ratio: 2.15;
   display: grid;
