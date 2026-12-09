@@ -15,7 +15,7 @@ python3 -m http.server 3000
 | --- | --- |
 | `/` | ブランド紹介、アプリ一覧 |
 | `/contact/` | totte 共通のお問い合わせ |
-| `/move-or-end/` | MOVE OR END の紹介、スクリーンショット枠、配信情報 |
+| `/move-or-end/` | MOVE OR END の紹介、配信情報 |
 | `/move-or-end/privacy/` | プライバシーポリシーの草案 |
 | `/move-or-end/terms/` | 利用規約の草案 |
 | `/move-or-end/support/` | MOVE OR END のお問い合わせ |
@@ -48,7 +48,6 @@ totte-website/
 
 - `assets/config.js` の `generalEmail` と `moveEmail` に受付用アドレスを入力します。両窓口で同じアドレスも利用できます。`appStore` と `googlePlay` にはそれぞれの公開後に HTTPS の配信 URL を入力します。
 - 通訳ゴリラのカードには共有画像と同じ絵柄の公式 App Store アイコンをローカル保存して使用しています。ブランドのロゴと OGP 用画像は仮素材です。MOVE OR END は提供いただいたキービジュアルをカード・詳細ページ・共有画像に使用しています。正式なアイコンやメインビジュアルに差し替える場合は `assets/images/` に保存し、各 HTML と `assets/site.css` の参照、必要に応じて画像寸法・代替テキスト・OGP 参照を更新してください。
-- MOVE OR END の紹介画像を用意したら `move-or-end/index.html` の `.gallery` 内の各枠を `<img>` に差し替えます。各画像に画面の内容を伝える `alt` と実寸に合った `width`、`height` を付けてください。
 - プライバシーポリシー・利用規約はいずれも草案表示と `noindex` を設定しています。`noindex` は検索結果への掲載を抑える指定で、URL による直接アクセスは可能です。SDK 設定や実際の通信、同意の挙動、端末内保存・バックアップ・削除、課金条件、問い合わせ窓口を確認し、正式版の本文と施行日が確定してから差し替え、草案表示と `noindex` を解除します。
 - `app-ads.txt` のコメント行を AdMob が発行する販売者レコードに置き換えます。配信後は `https://totte-app.jp/app-ads.txt` でレコードが取得できることを確認します。
 
