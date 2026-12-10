@@ -1,1 +1,1 @@
-# AdMob で発行された販売者レコードを公開時に追加
+google.com, pub-7766056883754811, DIRECT, f08c47fec0942fa0
