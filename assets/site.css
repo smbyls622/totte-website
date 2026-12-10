@@ -27,6 +27,7 @@ h1, h2, h3, p { margin: 0; }
 .header nav a, .footer a { font-weight: 700; font-size: .875rem; text-decoration: none; padding-block: .6rem; }
 .header nav a:hover, .footer a:hover { text-decoration: underline; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: 1rem; }
 .home-hero { border-bottom: 1px solid var(--line); }
 .hero-inner { text-align: center; padding-block: 65px 72px; }
 .eyebrow { font: 700 .72rem/1.5 var(--sans); letter-spacing: .19em; display: flex; align-items: center; gap: .65rem; }
