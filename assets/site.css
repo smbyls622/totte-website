@@ -28,33 +28,11 @@ h1, h2, h3, p { margin: 0; }
 .header nav a:hover, .footer a:hover { text-decoration: underline; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: 1rem; }
-.home-hero { position: relative; overflow: hidden; isolation: isolate; }
 .hero-inner {
   display: grid;
   justify-items: start;
   gap: .65rem;
   padding: clamp(48px, 7vw, 92px) 0;
-}
-.home-hero::before, .home-hero::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  pointer-events: none;
-}
-.home-hero::before {
-  width: clamp(130px, 20vw, 258px);
-  right: max(48px, calc((100% - 1120px) / 2));
-  top: 55%;
-  transform: translateY(-50%);
-  background: #b9c0a6;
-}
-.home-hero::after {
-  width: clamp(55px, 9vw, 110px);
-  right: calc(max(48px, (100% - 1120px) / 2) + clamp(112px, 17vw, 220px));
-  top: 15%;
-  background: #d9b3a7;
 }
 .eyebrow { font: 700 .72rem/1.5 var(--sans); letter-spacing: .19em; display: flex; align-items: center; gap: .65rem; }
 .dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); }
@@ -88,8 +66,7 @@ h1, h2, h3, p { margin: 0; }
 }
 .home .header { border-bottom: 1px solid #353b2e26; }
 .home .footer { border-color: #353b2e26; color: var(--ink); }
-.home .header-inner { min-height: 76px; }
-.home .wordmark img { width: 48px; height: 48px; }
+.home .header-inner { justify-content: flex-end; min-height: 76px; }
 .apps { padding-block: clamp(28px, 4vw, 56px) clamp(48px, 7vw, 92px); }
 .section-head { margin-bottom: clamp(20px, 3vw, 36px); }
 .section-head h2 {
@@ -214,12 +191,9 @@ h1, h2, h3, p { margin: 0; }
   .header-inner, .footer-inner { min-height: 62px; }
   .wordmark img { width: 46px; height: 46px; }
   .hero-inner { gap: .55rem; padding-block: 38px 42px; }
-  .home-hero::before { width: clamp(52px, 17vw, 115px); right: 18px; top: 57%; }
-  .home-hero::after { width: clamp(24px, 8vw, 54px); right: calc(15px + 15vw); top: 16%; }
   .hero-logo { width: min(78%, 370px); }
   .hero-caption { font-size: .78rem; letter-spacing: .06em; }
   .home .header-inner { min-height: 65px; }
-  .home .wordmark img { width: 44px; height: 44px; }
   .feature-grid, .app-card, .app-card:nth-child(even) { grid-template-columns: minmax(0, 1fr); }
   .app-card:nth-child(even) .card-art, .app-card:nth-child(even) .card-copy { grid-column: auto; grid-row: auto; }
   .app-card { border-radius: 23px; }
