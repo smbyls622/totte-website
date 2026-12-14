@@ -35,14 +35,23 @@ h1, h2, h3, p { margin: 0; }
   gap: 1rem;
   padding: clamp(30px, 5vw, 60px);
   text-align: center;
-  background: #e7e9dc;
+  background: #989880;
   border-radius: 28px;
 }
 .eyebrow { font: 700 .72rem/1.5 var(--sans); letter-spacing: .19em; display: flex; align-items: center; gap: .65rem; }
 .dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); }
-.hero-logo { width: clamp(154px, 26vw, 260px); }
-.hero-logo img { width: 100%; height: auto; border-radius: 19%; }
-.hero-caption { color: var(--muted); font-size: .9rem; font-weight: 400; }
+.hero-logo { width: min(100%, clamp(255px, 40vw, 460px)); }
+.hero-logo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.9;
+  object-fit: cover;
+  /* Blend the cropped image edges into the olive hero panel. */
+  mask-image: linear-gradient(90deg, transparent, #000 7% 94%, transparent),
+    linear-gradient(transparent, #000 12% 88%, transparent);
+  mask-composite: intersect;
+}
+.hero-caption { color: #2d3128; font-size: .9rem; font-weight: 400; }
 .apps { padding-block: 46px 76px; }
 .section-head { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 20px; }
 .section-head h2 { font-size: clamp(2.2rem, 5vw, 3rem); line-height: 1; letter-spacing: -.065em; }
