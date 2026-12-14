@@ -31,14 +31,14 @@ h1, h2, h3, p { margin: 0; }
 .home-hero { background: #989880; }
 .hero-inner {
   display: grid;
-  justify-items: center;
-  gap: clamp(14px, 2vw, 26px);
-  padding-block: clamp(48px, 6.3vw, 94px);
-  text-align: center;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(28px, 7vw, 100px);
+  padding-block: clamp(60px, 9vw, 126px);
 }
 .eyebrow { font: 700 .72rem/1.5 var(--sans); letter-spacing: .19em; display: flex; align-items: center; gap: .65rem; }
 .dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); }
-.hero-logo { width: min(100%, clamp(260px, 42vw, 500px)); }
+.hero-logo { width: 100%; }
 .hero-logo img {
   width: 100%;
   height: auto;
@@ -49,51 +49,86 @@ h1, h2, h3, p { margin: 0; }
   mask-image: linear-gradient(90deg, transparent 2%, #000 5% 95%, transparent 98%);
 }
 .hero-logo-filter { position: absolute; }
-.hero-caption { color: #292c21; font-size: .875rem; font-weight: 400; letter-spacing: .15em; }
+.hero-caption {
+  border-inline-start: 1px solid #292c2150;
+  padding: 1.2rem 0 1.2rem clamp(18px, 3vw, 42px);
+  color: #292c21;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  font-size: clamp(.85rem, 1.4vw, 1.1rem);
+  font-weight: 400;
+  letter-spacing: .09em;
+}
 .home .header { border-bottom: 0; }
 .home .header-inner { min-height: 80px; }
 .home .wordmark img { width: 48px; height: 48px; }
-.apps { padding-block: clamp(36px, 5vw, 70px) clamp(48px, 7vw, 96px); }
-.section-head {
-  display: flex;
-  align-items: center;
-  gap: clamp(16px, 3vw, 34px);
-  margin-bottom: 24px;
+.apps { padding-block: clamp(40px, 6vw, 84px) clamp(54px, 8vw, 112px); }
+.section-head { margin-bottom: clamp(24px, 4vw, 46px); }
+.section-head h2 {
+  font: 400 clamp(3.25rem, 6vw, 5rem)/.95 Georgia, serif;
+  letter-spacing: -.07em;
 }
-.section-head::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
-.section-head h2 { font: 400 clamp(2.8rem, 5vw, 4.2rem)/1 Georgia, serif; letter-spacing: -.06em; }
-.app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.5vw, 32px); }
-.app-card { background: var(--panel); border: 1px solid var(--line); border-radius: 19px; overflow: hidden; display: flex; flex-direction: column; }
+.app-grid { display: grid; gap: clamp(28px, 5vw, 60px); }
+.app-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(25px, 6vw, 84px);
+  padding-bottom: clamp(28px, 5vw, 60px);
+  border-bottom: 1px solid var(--line);
+}
+.app-card:nth-child(even) { grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); }
+.app-card:nth-child(even) .card-art { grid-column: 2; grid-row: 1; }
+.app-card:nth-child(even) .card-copy { grid-column: 1; grid-row: 1; }
 .linked-card { position: relative; }
 .linked-card .app-link::after { content: ""; position: absolute; inset: 0; }
 .card-art {
-  aspect-ratio: 2.25;
   display: grid;
-  grid-template-rows: minmax(0, 1fr);
   place-items: center;
-  overflow: hidden;
-  padding: clamp(20px, 3vw, 34px);
+  min-width: 0;
+  aspect-ratio: 1.65;
+  border-radius: 22px;
 }
 .card-art img {
-  width: auto;
-  height: 100%;
-  min-height: 0;
+  width: min(48%, 236px);
+  height: auto;
   aspect-ratio: 1;
   object-fit: contain;
   border-radius: 22%;
-  box-shadow: 0 9px 24px #252c2526;
+  box-shadow: 0 13px 30px #252c252d;
 }
 .gorilla-art { background: #e1e8d9; }
 .move-art { background: #dde3ed; }
-.card-copy { padding: clamp(21px, 2.5vw, 32px); display: flex; flex-direction: column; flex: 1; align-items: flex-start; }
+.card-copy { display: grid; justify-items: start; gap: .85rem; }
 .card-heading { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
-.card-copy h3 { font-size: clamp(1.4rem, 3vw, 1.85rem); letter-spacing: -.025em; line-height: 1.2; }
+.card-copy h3 {
+  font-size: clamp(1.65rem, 3.2vw, 2.7rem);
+  letter-spacing: -.045em;
+  line-height: 1.14;
+}
 .status { font-size: .68rem; background: #edf0e8; color: #42543d; padding: .12rem .5rem; border-radius: 1rem; }
-.tagline { font-weight: 700; margin-top: .65rem; }
-.description { color: var(--muted); font-size: .875rem; margin: .45rem 0 1rem; }
-.app-link { display: flex; align-items: center; justify-content: space-between; align-self: stretch; gap: .65rem; min-height: 46px; margin-top: auto; border-top: 1px solid var(--line); text-decoration: none; font-weight: 700; font-size: .875rem; }
+.tagline { font-size: clamp(.94rem, 1.6vw, 1.1rem); font-weight: 700; }
+.description { max-width: 33em; color: var(--muted); font-size: .9rem; }
+.app-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 44px;
+  margin-top: .4rem;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .875rem;
+}
 .app-link:hover, .app-card:focus-within .app-link { text-decoration: underline; }
-.app-link span { font: 400 1.2rem/1 var(--sans); }
+.app-link span {
+  display: grid;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border: 1px solid #c9cabb;
+  border-radius: 50%;
+  font: 400 1.15rem/1 var(--sans);
+}
+.app-link:hover span { background: #e9ecdf; }
 .dark {
   color-scheme: dark;
   --canvas: #090f1b;
@@ -134,11 +169,14 @@ h1, h2, h3, p { margin: 0; }
   .wrap { width: calc(100% - 36px); }
   .header-inner, .footer-inner { min-height: 62px; }
   .wordmark img { width: 46px; height: 46px; }
-  .hero-inner { padding-block: 46px 50px; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 12px; padding-block: 40px 46px; }
+  .hero-logo { width: min(100%, 390px); }
+  .hero-caption { border-inline-start: 0; padding: .4rem 0 0; text-align: center; }
   .home .header-inner { min-height: 65px; }
   .home .wordmark img { width: 44px; height: 44px; }
-  .app-grid, .feature-grid { grid-template-columns: minmax(0, 1fr); }
-  .card-copy { padding: 19px; }
+  .feature-grid, .app-card, .app-card:nth-child(even) { grid-template-columns: minmax(0, 1fr); }
+  .app-card:nth-child(even) .card-art, .app-card:nth-child(even) .card-copy { grid-column: auto; grid-row: auto; }
+  .card-copy { gap: .55rem; }
   .mission-inner { padding-bottom: 58px; }
 }
 .mission-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); column-gap: 2rem; align-items: start; justify-items: start; }
