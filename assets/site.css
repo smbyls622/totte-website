@@ -46,11 +46,11 @@ h1, h2, h3, p { margin: 0; }
   height: auto;
   aspect-ratio: 2.9;
   object-fit: cover;
-  /* Blend the cropped image edges into the olive hero panel. */
-  mask-image: linear-gradient(90deg, transparent, #000 7% 94%, transparent),
-    linear-gradient(transparent, #000 12% 88%, transparent);
-  mask-composite: intersect;
+  /* Make the original olive fill transparent while preserving the lettering and dots. */
+  filter: url(#hero-wordmark);
+  mask-image: linear-gradient(90deg, transparent, #000 2.5% 97.5%, transparent);
 }
+.hero-logo-filter { position: absolute; }
 .hero-caption { color: #2d3128; font-size: .9rem; font-weight: 400; }
 .apps { padding-block: 46px 76px; }
 .section-head { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 20px; }
