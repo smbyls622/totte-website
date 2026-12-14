@@ -31,14 +31,7 @@
 <svg width="0" height="0" aria-hidden="true" class="hero-logo-filter">
   <defs>
     <filter id="hero-wordmark" color-interpolation-filters="sRGB">
-      <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 17 0 0 -10.67" result="cutout"/>
-      <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 9 0 -7.06" result="lettering-mask"/>
-      <feFlood flood-color="#4a5640" result="olive"/>
-      <feComposite in="olive" in2="lettering-mask" operator="in" result="lettering"/>
-      <feMerge>
-        <feMergeNode in="cutout"/>
-        <feMergeNode in="lettering"/>
-      </feMerge>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 17 0 0 -10.67"/>
     </filter>
   </defs>
 </svg>
