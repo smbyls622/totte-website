@@ -35,7 +35,7 @@ h1, h2, h3, p { margin: 0; }
   align-items: end;
   gap: clamp(24px, 4vw, 58px);
   padding: clamp(56px, 7vw, 100px) clamp(28px, 5vw, 74px);
-  background: #989880;
+  background: #e2e6d8;
   border-radius: 28px clamp(46px, 9vw, 120px) 28px 28px;
 }
 .eyebrow { font: 700 .72rem/1.5 var(--sans); letter-spacing: .19em; display: flex; align-items: center; gap: .65rem; }
@@ -62,10 +62,10 @@ h1, h2, h3, p { margin: 0; }
   letter-spacing: .09em;
 }
 .home {
-  --canvas: #f2f1ea;
+  --canvas: #f4f5ee;
   --ink: #353b2e;
   --muted: #575e50;
-  --line: #dbddd1;
+  --line: #dee2d5;
   --accent: #506044;
   --art-sage: #e1e5d2;
   --art-blue: #dde3ed;
