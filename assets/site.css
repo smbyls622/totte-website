@@ -32,8 +32,8 @@ h1, h2, h3, p { margin: 0; }
 .hero-inner {
   display: grid;
   justify-items: start;
-  gap: 1rem;
-  padding: clamp(42px, 7vw, 92px) 0;
+  gap: .65rem;
+  padding: clamp(48px, 7vw, 92px) 0;
 }
 .home-hero::before, .home-hero::after {
   content: "";
@@ -44,20 +44,21 @@ h1, h2, h3, p { margin: 0; }
   pointer-events: none;
 }
 .home-hero::before {
-  width: clamp(250px, 42vw, 580px);
-  right: -9%;
-  bottom: -78%;
+  width: clamp(130px, 20vw, 258px);
+  right: max(48px, calc((100% - 1120px) / 2));
+  top: 55%;
+  transform: translateY(-50%);
   background: #b9c0a6;
 }
 .home-hero::after {
-  width: clamp(120px, 22vw, 310px);
-  right: 14%;
-  top: -55%;
+  width: clamp(55px, 9vw, 110px);
+  right: calc(max(48px, (100% - 1120px) / 2) + clamp(112px, 17vw, 220px));
+  top: 15%;
   background: #d9b3a7;
 }
 .eyebrow { font: 700 .72rem/1.5 var(--sans); letter-spacing: .19em; display: flex; align-items: center; gap: .65rem; }
 .dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); }
-.hero-logo { width: min(58%, 540px); }
+.hero-logo { width: min(62%, 540px); transform: translateX(-12.6%); }
 .hero-logo img {
   width: 100%;
   height: auto;
@@ -69,7 +70,6 @@ h1, h2, h3, p { margin: 0; }
 }
 .hero-logo-filter { position: absolute; }
 .hero-caption {
-  padding-inline-start: 1.6em;
   color: #25281e;
   font-size: .875rem;
   font-weight: 400;
@@ -91,7 +91,7 @@ h1, h2, h3, p { margin: 0; }
 .home .header-inner { min-height: 76px; }
 .home .wordmark img { width: 48px; height: 48px; }
 .apps { padding-block: clamp(28px, 4vw, 56px) clamp(48px, 7vw, 92px); }
-.section-head { margin-bottom: clamp(24px, 4vw, 46px); }
+.section-head { margin-bottom: clamp(20px, 3vw, 36px); }
 .section-head h2 {
   font: 700 clamp(2rem, 3.5vw, 3.1rem)/1.05 var(--sans);
   letter-spacing: -.045em;
@@ -102,13 +102,13 @@ h1, h2, h3, p { margin: 0; }
   grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
   align-items: center;
   gap: clamp(20px, 4vw, 56px);
-  padding: clamp(14px, 2.5vw, 32px);
+  padding: clamp(18px, 3vw, 42px);
   border-radius: 30px;
   background: var(--gorilla-panel);
 }
 .app-card:nth-child(even) { grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); background: var(--move-panel); }
 .app-card:nth-child(even) .card-art { grid-column: 2; grid-row: 1; }
-.app-card:nth-child(even) .card-copy { grid-column: 1; grid-row: 1; }
+.app-card:nth-child(even) .card-copy { grid-column: 1; grid-row: 1; padding-inline-start: clamp(8px, 2.1vw, 29px); }
 .linked-card { position: relative; }
 .linked-card .app-link::after { content: ""; position: absolute; inset: 0; }
 .card-art {
@@ -213,17 +213,17 @@ h1, h2, h3, p { margin: 0; }
   .wrap { width: calc(100% - 36px); }
   .header-inner, .footer-inner { min-height: 62px; }
   .wordmark img { width: 46px; height: 46px; }
-  .hero-inner { gap: .55rem; padding-block: 32px 38px; }
-  .home-hero::before { width: 49%; right: -28%; bottom: -44%; }
-  .home-hero::after { width: 29%; right: -11%; top: -32%; }
-  .hero-logo { width: min(84%, 370px); }
-  .hero-caption { padding-inline-start: 1em; font-size: .78rem; letter-spacing: .06em; }
+  .hero-inner { gap: .55rem; padding-block: 38px 42px; }
+  .home-hero::before { width: clamp(52px, 17vw, 115px); right: 18px; top: 57%; }
+  .home-hero::after { width: clamp(24px, 8vw, 54px); right: calc(15px + 15vw); top: 16%; }
+  .hero-logo { width: min(78%, 370px); }
+  .hero-caption { font-size: .78rem; letter-spacing: .06em; }
   .home .header-inner { min-height: 65px; }
   .home .wordmark img { width: 44px; height: 44px; }
   .feature-grid, .app-card, .app-card:nth-child(even) { grid-template-columns: minmax(0, 1fr); }
   .app-card:nth-child(even) .card-art, .app-card:nth-child(even) .card-copy { grid-column: auto; grid-row: auto; }
   .app-card { border-radius: 23px; }
-  .card-copy { gap: .55rem; padding: 0 5px 7px; }
+  .card-copy, .app-card:nth-child(even) .card-copy { gap: .55rem; padding: 0 8px 8px; }
   .mission-inner { padding-bottom: 58px; }
 }
 .mission-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); column-gap: 2rem; align-items: start; justify-items: start; }
