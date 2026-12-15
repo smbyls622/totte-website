@@ -129,16 +129,26 @@ h1, h2, h3, p { margin: 0; }
 }
 .gorilla-art { background: var(--art-sage); }
 .move-art { background: var(--art-blue); }
-.card-copy { display: grid; justify-items: start; gap: .85rem; }
+.card-copy {
+  display: grid;
+  justify-items: start;
+  gap: .8rem;
+  font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", Meiryo, sans-serif;
+}
 .card-heading { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
 .card-copy h3 {
-  font-size: clamp(1.65rem, 3.2vw, 2.7rem);
-  letter-spacing: -.045em;
-  line-height: 1.14;
+  font-size: clamp(1.45rem, 2.7vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: .035em;
+  line-height: 1.25;
+}
+.card-copy h3:lang(en) {
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: .045em;
 }
 .status { font-size: .68rem; background: #edf0e8; color: #42543d; padding: .12rem .5rem; border-radius: 1rem; }
-.tagline { font-size: clamp(.94rem, 1.6vw, 1.1rem); font-weight: 700; }
-.description { max-width: 33em; color: var(--muted); font-size: .9rem; }
+.tagline { font-size: clamp(.9rem, 1.45vw, 1.02rem); font-weight: 600; letter-spacing: .035em; line-height: 1.65; }
+.description { max-width: 31em; color: var(--muted); font-size: .9rem; letter-spacing: .035em; line-height: 1.95; }
 .app-link {
   display: inline-flex;
   align-items: center;
@@ -146,8 +156,9 @@ h1, h2, h3, p { margin: 0; }
   min-height: 44px;
   margin-top: .4rem;
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 600;
   font-size: .875rem;
+  letter-spacing: .035em;
 }
 .app-link:hover, .app-card:focus-within .app-link { text-decoration: underline; }
 .app-link span {
