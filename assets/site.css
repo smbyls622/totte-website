@@ -21,8 +21,9 @@ h1, h2, h3, p { margin: 0; }
 .skip:focus { transform: translateY(0); }
 .header { border-bottom: 1px solid var(--line); }
 .header-inner, .footer-inner { display: flex; justify-content: space-between; align-items: center; min-height: 74px; gap: 1rem; }
-.wordmark { flex: 0 0 auto; }
-.wordmark img { width: 58px; height: 58px; border-radius: 19%; }
+.wordmark { flex: 0 0 auto; overflow: hidden; }
+/* Crop the rounded corners baked into the original logo image. */
+.wordmark img { width: 58px; height: 58px; transform: scale(1.16); }
 .header nav { display: flex; gap: clamp(1rem, 4vw, 2.5rem); align-items: center; }
 .header nav a, .footer a { font-weight: 700; font-size: .875rem; text-decoration: none; padding-block: .6rem; }
 .header nav a:hover, .footer a:hover { text-decoration: underline; }
