@@ -46,7 +46,7 @@ totte-website/
 
 ## 公開前に設定する項目
 
-- `assets/config.js` の `generalEmail` と `moveEmail` に受付用アドレスを入力します。両窓口で同じアドレスも利用できます。`appStore` と `googlePlay` にはそれぞれの公開後に HTTPS の配信 URL を入力します。
+- `assets/config.js` の `generalEmail` と `moveEmail` に受付用アドレスを入力します。両窓口で同じアドレスも利用できます。MOVE OR END の配信リンクは `move-or-end/index.html` の配信情報欄で管理します。
 - 通訳ゴリラのカードには共有画像と同じ絵柄の公式 App Store アイコンをローカル保存して使用しています。ブランドのロゴと OGP 用画像は仮素材です。MOVE OR END は提供いただいたキービジュアルをカード・詳細ページ・共有画像に使用しています。正式なアイコンやメインビジュアルに差し替える場合は `assets/images/` に保存し、各 HTML と `assets/site.css` の参照、必要に応じて画像寸法・代替テキスト・OGP 参照を更新してください。
 - プライバシーポリシー・利用規約の内容を改定する場合は、該当ページの本文と最終更新日を更新します。
 - `app-ads.txt` のコメント行を AdMob が発行する販売者レコードに置き換えます。配信後は `https://totte-app.jp/app-ads.txt` でレコードが取得できることを確認します。
